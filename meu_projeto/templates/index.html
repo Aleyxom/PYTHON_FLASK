@@ -19,6 +19,12 @@
         <br><br>
 
         <button type="submit">Somar</button>
+
+        <label id="resposta">
+            {% if resultado is not none %}
+                Resultado: {{resultado}}
+            {%endif%}
+        </label>
     </form>
 </body>
 </html>

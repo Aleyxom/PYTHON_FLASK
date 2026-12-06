@@ -13,7 +13,7 @@ def somar():
 
     resultado = numero1 + numero2
 
-    return f"O resultado é: {resultado}"
+    return render_template("index.html", resultado=resultado)
 
 
 if __name__ == "__main__":
